@@ -1,0 +1,139 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    position: fixed;
+    height: 100px;
+    width: 100%;
+    background-color: white;
+
+}
+.main{
+    background-color: green;
+    padding: 10px 20px;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 30px;
+    width: 100%;
+
+}
+ h2{
+    margin-top: 10px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 700;
+    color: white;
+}
+.menu{
+    display: flex;
+    float: left;
+    width: 400px;
+    height: 70px;
+}
+ul{
+    display: flex;
+    float: left;
+    justify-content: center;
+    align-items: center;
+    margin-left: 400px;
+    
+
+}
+ul li{
+    margin-left: 90px;
+    font-size: 20px;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    top: 0;
+    right: 0;
+    z-index: 100;
+        padding:20px 0px;
+        margin-bottom: 100px;
+        
+
+}
+ul li a{
+    text-decoration: none;
+    transition: 0.9s ease-in-out;
+    margin-bottom: 5px;
+    color: white;
+
+    
+}
+.home{
+    padding: 10px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    margin-top: 4rem;
+}
+.About-sec p{
+    margin-top: 20px;
+}
+.btn{
+    text-decoration: none;
+    background-color: green;
+    border-radius: 65px;
+    margin-top: 30px;
+    font-size: 25px;
+    color: white;
+    margin-left: 10px;
+    border: 2px solid green;
+}
+.btn a{
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+.contact p{
+    font-size: 25px;
+    color: black;
+    margin-top: 30px;
+}
+.form{
+    margin-top: 100px;
+    left: -30px;
+    margin-right: 200px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 16px;
+    margin-bottom: 20px;
+    
+
+}
+.form input{
+    
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    cursor: pointer;
+    width: 30%;
+background: linear-gradient(0,0,0,8)50%,(0,0,0,5)50%;
+    transition: 0,5S ease-in-out;
+    
+    
+    
+}
+footer{
+    
+    font-size: 16px;
+    font-weight: 700;
+    bottom: 0;
+    left: 0;
+    margin-top: 70px;
+    background-color: green;
+    width: 100%;
+    height: 25px;
+    
+}
+footer p{
+    margin-left: 500px;
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+     color: white;
+     margin-top: 10px;
+}
+
+
+
